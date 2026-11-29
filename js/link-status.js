@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-11-28 02:42",
+ "generatedAt": "2026-11-29 01:10",
  "checked": 393,
- "elapsed": 505.3,
+ "elapsed": 174.3,
  "summary": {
-  "ok": 319,
+  "ok": 320,
   "blocked": 43,
   "dead": 7,
-  "unknown": 24
+  "unknown": 23
  },
  "items": [
   {
@@ -42,8 +42,8 @@ window.LINK_STATUS = {
    "cat": "常用",
    "name": "steam活動",
    "url": "https://steambase.io/sales",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "常用",
@@ -372,7 +372,7 @@ window.LINK_STATUS = {
    "name": "library",
    "url": "https://z-library.sk/",
    "kind": "unknown",
-   "detail": "307 重定向循环"
+   "detail": "连接被重置"
   },
   {
    "cat": "漫画",
@@ -1092,8 +1092,8 @@ window.LINK_STATUS = {
    "cat": "開發",
    "name": "iKuai",
    "url": "https://ikuai8.com/component/download",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200，302→www.ikuai8.com"
   },
   {
    "cat": "開發",
@@ -1373,7 +1373,7 @@ window.LINK_STATUS = {
    "name": "美亞",
    "url": "https://amazon.com",
    "kind": "ok",
-   "detail": "200，301→www.amazon.com"
+   "detail": "202，301→www.amazon.com"
   },
   {
    "cat": "海購",
@@ -1387,7 +1387,7 @@ window.LINK_STATUS = {
    "name": "德亞",
    "url": "https://amazon.de",
    "kind": "ok",
-   "detail": "200，301→www.amazon.de"
+   "detail": "202，301→www.amazon.de"
   },
   {
    "cat": "海購",
@@ -2156,8 +2156,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "海盗船",
    "url": "https://thepiratebay.org/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "磁力",
@@ -2331,8 +2331,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "日语字幕",
    "url": "https://kitsunekko.net/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "磁力",
@@ -2577,7 +2577,7 @@ window.LINK_STATUS = {
    "name": "denpasoft",
    "url": "https://denpasoft.com/",
    "kind": "blocked",
-   "detail": "反爬/人机验证（just a moment）"
+   "detail": "403"
   },
   {
    "cat": "galgame",
@@ -2632,8 +2632,8 @@ window.LINK_STATUS = {
    "cat": "galgame",
    "name": "hentait",
    "url": "https://hentaitorrents.com/jp/",
-   "kind": "unknown",
-   "detail": "520（源站/隧道异常）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "galgame",
