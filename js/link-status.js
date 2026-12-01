@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-11-30 01:54",
+ "generatedAt": "2026-12-01 09:22",
  "checked": 393,
- "elapsed": 124.5,
+ "elapsed": 183.3,
  "summary": {
-  "ok": 319,
-  "blocked": 44,
-  "dead": 7,
-  "unknown": 23
+  "ok": 321,
+  "blocked": 45,
+  "dead": 8,
+  "unknown": 19
  },
  "items": [
   {
@@ -43,7 +43,7 @@ window.LINK_STATUS = {
    "name": "steam活動",
    "url": "https://steambase.io/sales",
    "kind": "ok",
-   "detail": "200"
+   "detail": "200（复核后正常）"
   },
   {
    "cat": "常用",
@@ -238,8 +238,8 @@ window.LINK_STATUS = {
    "cat": "動漫壁紙",
    "name": "Gelbooru",
    "url": "https://gelbooru.com/index.php",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "blocked",
+   "detail": "429"
   },
   {
    "cat": "動漫壁紙",
@@ -350,8 +350,8 @@ window.LINK_STATUS = {
    "cat": "漫画",
    "name": "安娜的档案",
    "url": "https://annas-archive.is/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "blocked",
+   "detail": "429"
   },
   {
    "cat": "漫画",
@@ -371,8 +371,8 @@ window.LINK_STATUS = {
    "cat": "漫画",
    "name": "library",
    "url": "https://z-library.sk/",
-   "kind": "unknown",
-   "detail": "307 重定向循环"
+   "kind": "dead",
+   "detail": "517"
   },
   {
    "cat": "漫画",
@@ -1407,8 +1407,8 @@ window.LINK_STATUS = {
    "cat": "海購",
    "name": "Bigboy",
    "url": "https://bigboytoyz.jp/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200，301→www.bigboytoyz.jp"
   },
   {
    "cat": "海購",
@@ -1604,7 +1604,7 @@ window.LINK_STATUS = {
    "name": "吾爱破解",
    "url": "https://52pojie.cn/",
    "kind": "ok",
-   "detail": "200，301→www.52pojie.cn"
+   "detail": "200，301→www.52pojie.cn（复核后正常）"
   },
   {
    "cat": "論壇",
@@ -2093,8 +2093,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "QBit",
    "url": "https://qbittorrent.org/",
-   "kind": "blocked",
-   "detail": "403"
+   "kind": "ok",
+   "detail": "200，301→www.qbittorrent.org"
   },
   {
    "cat": "磁力",
@@ -2156,8 +2156,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "海盗船",
    "url": "https://thepiratebay.org/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "磁力",
@@ -2331,8 +2331,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "日语字幕",
    "url": "https://kitsunekko.net/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "磁力",
@@ -2374,7 +2374,7 @@ window.LINK_STATUS = {
    "name": "AniDB",
    "url": "https://anidb.net/",
    "kind": "blocked",
-   "detail": "反爬/人机验证（just a moment）"
+   "detail": "反爬/人机验证（attention required）"
   },
   {
    "cat": "磁力",
@@ -2632,8 +2632,8 @@ window.LINK_STATUS = {
    "cat": "galgame",
    "name": "hentait",
    "url": "https://hentaitorrents.com/jp/",
-   "kind": "unknown",
-   "detail": "520（源站/隧道异常）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "galgame",
@@ -2695,8 +2695,8 @@ window.LINK_STATUS = {
    "cat": "ASMR",
    "name": "otoban",
    "url": "https://otobanana.com/deep/",
-   "kind": "unknown",
-   "detail": "503（维护/限流）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "GameBuying",
