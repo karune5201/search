@@ -1,12 +1,12 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-12-01 09:22",
+ "generatedAt": "2026-12-02 16:01",
  "checked": 393,
- "elapsed": 183.3,
+ "elapsed": 124.5,
  "summary": {
-  "ok": 321,
-  "blocked": 45,
-  "dead": 8,
+  "ok": 320,
+  "blocked": 44,
+  "dead": 10,
   "unknown": 19
  },
  "items": [
@@ -42,8 +42,8 @@ window.LINK_STATUS = {
    "cat": "常用",
    "name": "steam活動",
    "url": "https://steambase.io/sales",
-   "kind": "ok",
-   "detail": "200（复核后正常）"
+   "kind": "dead",
+   "detail": "500"
   },
   {
    "cat": "常用",
@@ -350,8 +350,8 @@ window.LINK_STATUS = {
    "cat": "漫画",
    "name": "安娜的档案",
    "url": "https://annas-archive.is/",
-   "kind": "blocked",
-   "detail": "429"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "漫画",
@@ -820,7 +820,7 @@ window.LINK_STATUS = {
    "name": "Viber",
    "url": "https://viber.com/en/",
    "kind": "ok",
-   "detail": "200，301→www.viber.com:443"
+   "detail": "202，301→www.viber.com:443"
   },
   {
    "cat": "社交",
@@ -1604,7 +1604,7 @@ window.LINK_STATUS = {
    "name": "吾爱破解",
    "url": "https://52pojie.cn/",
    "kind": "ok",
-   "detail": "200，301→www.52pojie.cn（复核后正常）"
+   "detail": "200，301→www.52pojie.cn"
   },
   {
    "cat": "論壇",
@@ -2156,8 +2156,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "海盗船",
    "url": "https://thepiratebay.org/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "磁力",
@@ -2331,8 +2331,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "日语字幕",
    "url": "https://kitsunekko.net/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "磁力",
@@ -2374,7 +2374,7 @@ window.LINK_STATUS = {
    "name": "AniDB",
    "url": "https://anidb.net/",
    "kind": "blocked",
-   "detail": "反爬/人机验证（attention required）"
+   "detail": "反爬/人机验证（just a moment）"
   },
   {
    "cat": "磁力",
@@ -2409,7 +2409,7 @@ window.LINK_STATUS = {
    "name": "优郁的弟弟",
    "url": "https://ttloli.com/",
    "kind": "ok",
-   "detail": "200"
+   "detail": "200，302→www.ttloli.com"
   },
   {
    "cat": "galgame",
@@ -2436,8 +2436,8 @@ window.LINK_STATUS = {
    "cat": "galgame",
    "name": "loverslab",
    "url": "https://loverslab.com/",
-   "kind": "ok",
-   "detail": "200，301→www.loverslab.com"
+   "kind": "dead",
+   "detail": "502"
   },
   {
    "cat": "galgame",
@@ -2577,7 +2577,7 @@ window.LINK_STATUS = {
    "name": "denpasoft",
    "url": "https://denpasoft.com/",
    "kind": "blocked",
-   "detail": "403"
+   "detail": "反爬/人机验证（just a moment）"
   },
   {
    "cat": "galgame",
@@ -2674,8 +2674,8 @@ window.LINK_STATUS = {
    "cat": "ASMR",
    "name": "jasmr",
    "url": "https://japaneseasmr.com/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "blocked",
+   "detail": "反爬/人机验证（just a moment）"
   },
   {
    "cat": "ASMR",
@@ -2737,8 +2737,8 @@ window.LINK_STATUS = {
    "cat": "GameBuying",
    "name": "Kagura",
    "url": "https://kaguragames.com/",
-   "kind": "blocked",
-   "detail": "反爬/人机验证（just a moment）"
+   "kind": "ok",
+   "detail": "200，301→www.kaguragames.com"
   },
   {
    "cat": "gal网盘直链",
