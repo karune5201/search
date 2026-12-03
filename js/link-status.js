@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-12-02 16:01",
+ "generatedAt": "2026-12-03 20:31",
  "checked": 393,
- "elapsed": 124.5,
+ "elapsed": 127.3,
  "summary": {
   "ok": 320,
   "blocked": 44,
-  "dead": 10,
-  "unknown": 19
+  "dead": 9,
+  "unknown": 20
  },
  "items": [
   {
@@ -309,7 +309,7 @@ window.LINK_STATUS = {
    "name": "bilbil",
    "url": "https://bilibili.com/",
    "kind": "ok",
-   "detail": "200，302→www.bilibili.com"
+   "detail": "200，301→www.bilibili.com"
   },
   {
    "cat": "動漫",
@@ -420,8 +420,8 @@ window.LINK_STATUS = {
    "cat": "漫画",
    "name": "漫核",
    "url": "https://comicores.com/",
-   "kind": "ok",
-   "detail": "200，301→www.comicores.cc"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "漫画",
@@ -820,7 +820,7 @@ window.LINK_STATUS = {
    "name": "Viber",
    "url": "https://viber.com/en/",
    "kind": "ok",
-   "detail": "202，301→www.viber.com:443"
+   "detail": "200，301→www.viber.com:443"
   },
   {
    "cat": "社交",
@@ -2072,8 +2072,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "FDM",
    "url": "https://freedownloadmanager.org/zh/download.htm",
-   "kind": "ok",
-   "detail": "200，301→www.freedownloadmanager.org"
+   "kind": "unknown",
+   "detail": "503（维护/限流），301→www.freedownloadmanager.org"
   },
   {
    "cat": "磁力",
@@ -2177,8 +2177,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "nyaaland",
    "url": "https://nyaa.land",
-   "kind": "unknown",
-   "detail": "523（源站/隧道异常）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "磁力",
@@ -2436,8 +2436,8 @@ window.LINK_STATUS = {
    "cat": "galgame",
    "name": "loverslab",
    "url": "https://loverslab.com/",
-   "kind": "dead",
-   "detail": "502"
+   "kind": "ok",
+   "detail": "200，301→www.loverslab.com"
   },
   {
    "cat": "galgame",
@@ -2674,8 +2674,8 @@ window.LINK_STATUS = {
    "cat": "ASMR",
    "name": "jasmr",
    "url": "https://japaneseasmr.com/",
-   "kind": "blocked",
-   "detail": "反爬/人机验证（just a moment）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "ASMR",
@@ -2737,8 +2737,8 @@ window.LINK_STATUS = {
    "cat": "GameBuying",
    "name": "Kagura",
    "url": "https://kaguragames.com/",
-   "kind": "ok",
-   "detail": "200，301→www.kaguragames.com"
+   "kind": "blocked",
+   "detail": "反爬/人机验证（just a moment）"
   },
   {
    "cat": "gal网盘直链",
