@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-12-03 20:31",
+ "generatedAt": "2026-12-05 02:24",
  "checked": 393,
- "elapsed": 127.3,
+ "elapsed": 170.0,
  "summary": {
-  "ok": 320,
+  "ok": 318,
   "blocked": 44,
   "dead": 9,
-  "unknown": 20
+  "unknown": 22
  },
  "items": [
   {
@@ -309,7 +309,7 @@ window.LINK_STATUS = {
    "name": "bilbil",
    "url": "https://bilibili.com/",
    "kind": "ok",
-   "detail": "200，301→www.bilibili.com"
+   "detail": "200，302→www.bilibili.com"
   },
   {
    "cat": "動漫",
@@ -420,8 +420,8 @@ window.LINK_STATUS = {
    "cat": "漫画",
    "name": "漫核",
    "url": "https://comicores.com/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200，301→www.comicores.cc"
   },
   {
    "cat": "漫画",
@@ -1932,8 +1932,8 @@ window.LINK_STATUS = {
    "cat": "遊戲",
    "name": "rutracker",
    "url": "https://rutracker.org/forum/index.php",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "遊戲",
@@ -2072,8 +2072,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "FDM",
    "url": "https://freedownloadmanager.org/zh/download.htm",
-   "kind": "unknown",
-   "detail": "503（维护/限流），301→www.freedownloadmanager.org"
+   "kind": "ok",
+   "detail": "200，301→www.freedownloadmanager.org"
   },
   {
    "cat": "磁力",
@@ -2247,8 +2247,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "btdig",
    "url": "https://en.btdig.com/",
-   "kind": "ok",
-   "detail": "200，302→www.btdig.com"
+   "kind": "unknown",
+   "detail": "网络不可达"
   },
   {
    "cat": "磁力",
@@ -2275,8 +2275,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "rutracker",
    "url": "https://rutracker.org/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "磁力",
@@ -2478,8 +2478,8 @@ window.LINK_STATUS = {
    "cat": "galgame",
    "name": "acg嘤嘤怪",
    "url": "https://acgyyg.ru/",
-   "kind": "ok",
-   "detail": "200，301→acgyyg.cc"
+   "kind": "unknown",
+   "detail": "连接被拒"
   },
   {
    "cat": "galgame",
@@ -2577,7 +2577,7 @@ window.LINK_STATUS = {
    "name": "denpasoft",
    "url": "https://denpasoft.com/",
    "kind": "blocked",
-   "detail": "反爬/人机验证（just a moment）"
+   "detail": "403"
   },
   {
    "cat": "galgame",
