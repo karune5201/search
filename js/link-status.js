@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-12-08 06:45",
+ "generatedAt": "2026-12-09 04:40",
  "checked": 393,
- "elapsed": 161.6,
+ "elapsed": 124.0,
  "summary": {
-  "ok": 323,
-  "blocked": 46,
-  "dead": 10,
-  "unknown": 14
+  "ok": 319,
+  "blocked": 45,
+  "dead": 11,
+  "unknown": 18
  },
  "items": [
   {
@@ -28,15 +28,15 @@ window.LINK_STATUS = {
    "cat": "常用",
    "name": "異星",
    "url": "https://yxssp.com/",
-   "kind": "ok",
-   "detail": "200，301→www.yxssp.com"
+   "kind": "dead",
+   "detail": "500"
   },
   {
    "cat": "常用",
    "name": "steamdb",
    "url": "https://steamdb.info/",
    "kind": "blocked",
-   "detail": "403"
+   "detail": "反爬/人机验证（checking your browser）"
   },
   {
    "cat": "常用",
@@ -189,15 +189,15 @@ window.LINK_STATUS = {
    "cat": "動漫壁紙",
    "name": "K站",
    "url": "https://konachan.net/",
-   "kind": "blocked",
-   "detail": "反爬/人机验证（attention required）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "動漫壁紙",
    "name": "Y站",
    "url": "https://yande.re/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "動漫壁紙",
@@ -238,8 +238,8 @@ window.LINK_STATUS = {
    "cat": "動漫壁紙",
    "name": "Gelbooru",
    "url": "https://gelbooru.com/index.php",
-   "kind": "blocked",
-   "detail": "429"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "動漫壁紙",
@@ -252,8 +252,8 @@ window.LINK_STATUS = {
    "cat": "動漫壁紙",
    "name": "Sankaku",
    "url": "https://sankakucomplex.com/",
-   "kind": "ok",
-   "detail": "200，301→www.sankakucomplex.com"
+   "kind": "unknown",
+   "detail": "连接被重置"
   },
   {
    "cat": "動漫壁紙",
@@ -322,8 +322,8 @@ window.LINK_STATUS = {
    "cat": "動漫",
    "name": "animoe",
    "url": "https://animoe.org/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "blocked",
+   "detail": "反爬/人机验证（just a moment）"
   },
   {
    "cat": "動漫",
@@ -820,7 +820,7 @@ window.LINK_STATUS = {
    "name": "Viber",
    "url": "https://viber.com/en/",
    "kind": "ok",
-   "detail": "202，301→www.viber.com:443"
+   "detail": "200，301→www.viber.com:443"
   },
   {
    "cat": "社交",
@@ -931,8 +931,8 @@ window.LINK_STATUS = {
    "cat": "工具",
    "name": "whoer",
    "url": "https://whoer.net/zh",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "blocked",
+   "detail": "反爬/人机验证（attention required）"
   },
   {
    "cat": "工具",
@@ -1050,8 +1050,8 @@ window.LINK_STATUS = {
    "cat": "開發",
    "name": "OpenWrt",
    "url": "https://openwrt.org/zh/start",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "開發",
@@ -1491,8 +1491,8 @@ window.LINK_STATUS = {
    "cat": "转运",
    "name": "tenso",
    "url": "https://tenso.com/chs",
-   "kind": "ok",
-   "detail": "200，301→www.tenso.com"
+   "kind": "unknown",
+   "detail": "503（维护/限流），301→www.tenso.com"
   },
   {
    "cat": "转运",
@@ -1589,8 +1589,8 @@ window.LINK_STATUS = {
    "cat": "論壇",
    "name": "天使動漫",
    "url": "https://tsdm39.com/",
-   "kind": "ok",
-   "detail": "200，301→www.tsdm39.com"
+   "kind": "blocked",
+   "detail": "403，301→www.tsdm39.com"
   },
   {
    "cat": "論壇",
@@ -1918,8 +1918,8 @@ window.LINK_STATUS = {
    "cat": "遊戲",
    "name": "聯機補丁",
    "url": "https://online-fix.me/",
-   "kind": "blocked",
-   "detail": "反爬/人机验证（attention required）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "遊戲",
@@ -1932,8 +1932,8 @@ window.LINK_STATUS = {
    "cat": "遊戲",
    "name": "rutracker",
    "url": "https://rutracker.org/forum/index.php",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "遊戲",
@@ -2135,8 +2135,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "sukebei",
    "url": "https://sukebei.nyaa.si/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "磁力",
@@ -2275,8 +2275,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "rutracker",
    "url": "https://rutracker.org/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "磁力",
@@ -2331,8 +2331,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "日语字幕",
    "url": "https://kitsunekko.net/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "磁力",
@@ -2374,7 +2374,7 @@ window.LINK_STATUS = {
    "name": "AniDB",
    "url": "https://anidb.net/",
    "kind": "blocked",
-   "detail": "反爬/人机验证（attention required）"
+   "detail": "反爬/人机验证（just a moment）"
   },
   {
    "cat": "磁力",
@@ -2667,8 +2667,8 @@ window.LINK_STATUS = {
    "cat": "ASMR",
    "name": "heniasmr",
    "url": "https://hentaiasmr.moe/",
-   "kind": "blocked",
-   "detail": "反爬/人机验证（just a moment）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "ASMR",
