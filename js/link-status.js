@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-12-09 04:40",
+ "generatedAt": "2026-12-10 08:53",
  "checked": 393,
- "elapsed": 124.0,
+ "elapsed": 411.0,
  "summary": {
-  "ok": 319,
-  "blocked": 45,
-  "dead": 11,
-  "unknown": 18
+  "ok": 320,
+  "blocked": 43,
+  "dead": 9,
+  "unknown": 21
  },
  "items": [
   {
@@ -21,15 +21,15 @@ window.LINK_STATUS = {
    "cat": "常用",
    "name": "書音資源",
    "url": "https://suyin66.com/",
-   "kind": "ok",
-   "detail": "200，301→www.suyin66.com"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "常用",
    "name": "異星",
    "url": "https://yxssp.com/",
-   "kind": "dead",
-   "detail": "500"
+   "kind": "ok",
+   "detail": "200，301→www.yxssp.com"
   },
   {
    "cat": "常用",
@@ -252,8 +252,8 @@ window.LINK_STATUS = {
    "cat": "動漫壁紙",
    "name": "Sankaku",
    "url": "https://sankakucomplex.com/",
-   "kind": "unknown",
-   "detail": "连接被重置"
+   "kind": "ok",
+   "detail": "200，301→www.sankakucomplex.com"
   },
   {
    "cat": "動漫壁紙",
@@ -343,8 +343,8 @@ window.LINK_STATUS = {
    "cat": "動漫",
    "name": "anime1",
    "url": "https://anime1.me/",
-   "kind": "dead",
-   "detail": "域名解析失败（域名不存在）"
+   "kind": "unknown",
+   "detail": "DNS 临时解析失败"
   },
   {
    "cat": "漫画",
@@ -820,7 +820,7 @@ window.LINK_STATUS = {
    "name": "Viber",
    "url": "https://viber.com/en/",
    "kind": "ok",
-   "detail": "200，301→www.viber.com:443"
+   "detail": "202，301→www.viber.com:443"
   },
   {
    "cat": "社交",
@@ -994,8 +994,8 @@ window.LINK_STATUS = {
    "cat": "工具",
    "name": "FairyBox",
    "url": "http://fairymusicbox.com/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "開發",
@@ -1050,8 +1050,8 @@ window.LINK_STATUS = {
    "cat": "開發",
    "name": "OpenWrt",
    "url": "https://openwrt.org/zh/start",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "開發",
@@ -1169,8 +1169,8 @@ window.LINK_STATUS = {
    "cat": "開發",
    "name": "山已几子木",
    "url": "https://msdn.sjjzm.com/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "网络不可达"
   },
   {
    "cat": "開發",
@@ -1366,28 +1366,28 @@ window.LINK_STATUS = {
    "name": "日亞",
    "url": "https://amazon.co.jp/",
    "kind": "ok",
-   "detail": "200，301→www.amazon.co.jp"
+   "detail": "202，301→www.amazon.co.jp"
   },
   {
    "cat": "海購",
    "name": "美亞",
    "url": "https://amazon.com",
    "kind": "ok",
-   "detail": "200，301→www.amazon.com"
+   "detail": "202，301→www.amazon.com"
   },
   {
    "cat": "海購",
    "name": "英亞",
    "url": "https://amazon.co.uk/",
    "kind": "ok",
-   "detail": "200，301→www.amazon.co.uk"
+   "detail": "202，301→www.amazon.co.uk"
   },
   {
    "cat": "海購",
    "name": "德亞",
    "url": "https://amazon.de",
    "kind": "ok",
-   "detail": "200，301→www.amazon.de"
+   "detail": "202，301→www.amazon.de"
   },
   {
    "cat": "海購",
@@ -1547,15 +1547,15 @@ window.LINK_STATUS = {
    "cat": "網盤",
    "name": "文叔叔",
    "url": "https://wenshushu.cn/",
-   "kind": "ok",
-   "detail": "200，301→www.wenshushu.cn"
+   "kind": "unknown",
+   "detail": "超时，301→www.wenshushu.cn"
   },
   {
    "cat": "網盤",
    "name": "奶牛快傳",
    "url": "https://cowtransfer.com/",
-   "kind": "blocked",
-   "detail": "405"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "網盤",
@@ -1589,8 +1589,8 @@ window.LINK_STATUS = {
    "cat": "論壇",
    "name": "天使動漫",
    "url": "https://tsdm39.com/",
-   "kind": "blocked",
-   "detail": "403，301→www.tsdm39.com"
+   "kind": "ok",
+   "detail": "200，301→www.tsdm39.com"
   },
   {
    "cat": "論壇",
@@ -2331,8 +2331,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "日语字幕",
    "url": "https://kitsunekko.net/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "磁力",
