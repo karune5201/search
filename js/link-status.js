@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-12-10 08:53",
+ "generatedAt": "2026-12-11 10:05",
  "checked": 393,
- "elapsed": 411.0,
+ "elapsed": 117.8,
  "summary": {
-  "ok": 320,
-  "blocked": 43,
+  "ok": 323,
+  "blocked": 45,
   "dead": 9,
-  "unknown": 21
+  "unknown": 16
  },
  "items": [
   {
@@ -21,8 +21,8 @@ window.LINK_STATUS = {
    "cat": "常用",
    "name": "書音資源",
    "url": "https://suyin66.com/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200，301→www.suyin66.com"
   },
   {
    "cat": "常用",
@@ -994,8 +994,8 @@ window.LINK_STATUS = {
    "cat": "工具",
    "name": "FairyBox",
    "url": "http://fairymusicbox.com/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "開發",
@@ -1169,8 +1169,8 @@ window.LINK_STATUS = {
    "cat": "開發",
    "name": "山已几子木",
    "url": "https://msdn.sjjzm.com/",
-   "kind": "unknown",
-   "detail": "网络不可达"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "開發",
@@ -1380,7 +1380,7 @@ window.LINK_STATUS = {
    "name": "英亞",
    "url": "https://amazon.co.uk/",
    "kind": "ok",
-   "detail": "202，301→www.amazon.co.uk"
+   "detail": "200，301→www.amazon.co.uk"
   },
   {
    "cat": "海購",
@@ -1547,15 +1547,15 @@ window.LINK_STATUS = {
    "cat": "網盤",
    "name": "文叔叔",
    "url": "https://wenshushu.cn/",
-   "kind": "unknown",
-   "detail": "超时，301→www.wenshushu.cn"
+   "kind": "ok",
+   "detail": "200，301→www.wenshushu.cn"
   },
   {
    "cat": "網盤",
    "name": "奶牛快傳",
    "url": "https://cowtransfer.com/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "blocked",
+   "detail": "405"
   },
   {
    "cat": "網盤",
@@ -1589,8 +1589,8 @@ window.LINK_STATUS = {
    "cat": "論壇",
    "name": "天使動漫",
    "url": "https://tsdm39.com/",
-   "kind": "ok",
-   "detail": "200，301→www.tsdm39.com"
+   "kind": "blocked",
+   "detail": "403，301→www.tsdm39.com"
   },
   {
    "cat": "論壇",
@@ -2577,7 +2577,7 @@ window.LINK_STATUS = {
    "name": "denpasoft",
    "url": "https://denpasoft.com/",
    "kind": "blocked",
-   "detail": "反爬/人机验证（just a moment）"
+   "detail": "403"
   },
   {
    "cat": "galgame",
