@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-12-16 09:12",
+ "generatedAt": "2026-12-17 01:29",
  "checked": 393,
- "elapsed": 139.7,
+ "elapsed": 506.6,
  "summary": {
-  "ok": 321,
-  "blocked": 45,
+  "ok": 317,
+  "blocked": 46,
   "dead": 9,
-  "unknown": 18
+  "unknown": 21
  },
  "items": [
   {
@@ -434,8 +434,8 @@ window.LINK_STATUS = {
    "cat": "漫画",
    "name": "漫画柜",
    "url": "https://manhuagui.com/",
-   "kind": "ok",
-   "detail": "200，301→www.manhuagui.com"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "漫画",
@@ -820,7 +820,7 @@ window.LINK_STATUS = {
    "name": "Viber",
    "url": "https://viber.com/en/",
    "kind": "ok",
-   "detail": "202，301→www.viber.com:443"
+   "detail": "200，301→www.viber.com:443"
   },
   {
    "cat": "社交",
@@ -1092,8 +1092,8 @@ window.LINK_STATUS = {
    "cat": "開發",
    "name": "iKuai",
    "url": "https://ikuai8.com/component/download",
-   "kind": "ok",
-   "detail": "200，302→www.ikuai8.com"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "開發",
@@ -1589,8 +1589,8 @@ window.LINK_STATUS = {
    "cat": "論壇",
    "name": "天使動漫",
    "url": "https://tsdm39.com/",
-   "kind": "ok",
-   "detail": "200，301→www.tsdm39.com"
+   "kind": "blocked",
+   "detail": "403，301→www.tsdm39.com"
   },
   {
    "cat": "論壇",
@@ -1932,8 +1932,8 @@ window.LINK_STATUS = {
    "cat": "遊戲",
    "name": "rutracker",
    "url": "https://rutracker.org/forum/index.php",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "遊戲",
@@ -2247,8 +2247,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "btdig",
    "url": "https://en.btdig.com/",
-   "kind": "unknown",
-   "detail": "网络不可达"
+   "kind": "ok",
+   "detail": "200，302→www.btdig.com"
   },
   {
    "cat": "磁力",
@@ -2275,8 +2275,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "rutracker",
    "url": "https://rutracker.org/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "磁力",
@@ -2331,8 +2331,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "日语字幕",
    "url": "https://kitsunekko.net/",
-   "kind": "ok",
-   "detail": "200"
+   "kind": "unknown",
+   "detail": "超时"
   },
   {
    "cat": "磁力",
@@ -2415,8 +2415,8 @@ window.LINK_STATUS = {
    "cat": "galgame",
    "name": "初音的青葱",
    "url": "https://fufugal.com/",
-   "kind": "unknown",
-   "detail": "两次结果不一致（超时 / 502）"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "galgame",
@@ -2577,7 +2577,7 @@ window.LINK_STATUS = {
    "name": "denpasoft",
    "url": "https://denpasoft.com/",
    "kind": "blocked",
-   "detail": "403"
+   "detail": "反爬/人机验证（just a moment）"
   },
   {
    "cat": "galgame",
