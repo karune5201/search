@@ -1,13 +1,13 @@
 /* 由 tools/check-links.py 自动生成，请勿手动修改 */
 window.LINK_STATUS = {
- "generatedAt": "2026-12-17 01:29",
+ "generatedAt": "2026-12-17 23:30",
  "checked": 393,
- "elapsed": 506.6,
+ "elapsed": 123.9,
  "summary": {
-  "ok": 317,
-  "blocked": 46,
-  "dead": 9,
-  "unknown": 21
+  "ok": 320,
+  "blocked": 45,
+  "dead": 10,
+  "unknown": 18
  },
  "items": [
   {
@@ -1092,8 +1092,8 @@ window.LINK_STATUS = {
    "cat": "開發",
    "name": "iKuai",
    "url": "https://ikuai8.com/component/download",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200，302→www.ikuai8.com"
   },
   {
    "cat": "開發",
@@ -1156,7 +1156,7 @@ window.LINK_STATUS = {
    "name": "MSDN",
    "url": "https://msdn.itellyou.cn/",
    "kind": "ok",
-   "detail": "200（复核后正常）"
+   "detail": "200"
   },
   {
    "cat": "開發",
@@ -1589,8 +1589,8 @@ window.LINK_STATUS = {
    "cat": "論壇",
    "name": "天使動漫",
    "url": "https://tsdm39.com/",
-   "kind": "blocked",
-   "detail": "403，301→www.tsdm39.com"
+   "kind": "ok",
+   "detail": "200，301→www.tsdm39.com"
   },
   {
    "cat": "論壇",
@@ -1932,8 +1932,8 @@ window.LINK_STATUS = {
    "cat": "遊戲",
    "name": "rutracker",
    "url": "https://rutracker.org/forum/index.php",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "遊戲",
@@ -2142,8 +2142,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "anirena",
    "url": "https://anirena.com/",
-   "kind": "ok",
-   "detail": "200，302→www.anirena.com"
+   "kind": "dead",
+   "detail": "域名解析失败（域名不存在）"
   },
   {
    "cat": "磁力",
@@ -2275,8 +2275,8 @@ window.LINK_STATUS = {
    "cat": "磁力",
    "name": "rutracker",
    "url": "https://rutracker.org/",
-   "kind": "unknown",
-   "detail": "超时"
+   "kind": "ok",
+   "detail": "200"
   },
   {
    "cat": "磁力",
@@ -2402,7 +2402,7 @@ window.LINK_STATUS = {
    "name": "量子Acg",
    "url": "https://lzacg.org/",
    "kind": "ok",
-   "detail": "200，301→lzacg.cc"
+   "detail": "200，301→lzacg.app"
   },
   {
    "cat": "galgame",
@@ -2577,7 +2577,7 @@ window.LINK_STATUS = {
    "name": "denpasoft",
    "url": "https://denpasoft.com/",
    "kind": "blocked",
-   "detail": "反爬/人机验证（just a moment）"
+   "detail": "403"
   },
   {
    "cat": "galgame",
