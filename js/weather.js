@@ -114,12 +114,16 @@
     }
 
     var started = false;
+    var lastKey = '';
 
-    /* 坐标到了就去取天气；缓存里的坐标直接复用 */
+    /* 坐标到了就去取天气；缓存里的坐标直接复用。
+       ipinfo 刷新/换网络后会再次派发 geo:ready，坐标变了就重新取，别一直用旧的。 */
     window.addEventListener('geo:ready', function (e) {
         var d = e && e.detail;
         if (!d || typeof d.lat !== 'number' || typeof d.lon !== 'number') return;
-        if (started) return;
+        var key = d.lat + ',' + d.lon + ',' + (d.city || '');
+        if (key === lastKey) return;
+        lastKey = key;
         started = true;
 
         var cached = readCache();

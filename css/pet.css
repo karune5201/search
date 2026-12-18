@@ -39,9 +39,18 @@
     outline: none;
 }
 
-/* 竖屏（且还没横过屏）时把手整条不给，见 js/pet.js 的 syncHandle() */
+/* 竖屏（且还没横过屏）时把手只留一条细边，见 js/pet.js 的 syncHandle()；
+   不再整条隐藏，保证任何时候都有入口能打开桌宠 */
 .pet-toggle.is-off {
-    display: none;
+    margin-left: -36px;
+    opacity: .82;
+}
+
+.pet-toggle.is-off:hover,
+.pet-toggle.is-off:focus-visible {
+    margin-left: -18px;
+    opacity: 1;
+    outline: none;
 }
 
 .pet {

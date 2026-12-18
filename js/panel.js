@@ -80,10 +80,23 @@
         return JSON.parse(JSON.stringify(x));
     }
 
+    function isDraft(v) {
+        if (Object.prototype.toString.call(v) !== '[object Array]' || !v.length) return false;
+        for (var i = 0; i < v.length; i++) {
+            var c = v[i];
+            if (!c || typeof c !== 'object' || typeof c.cat !== 'string' || !Array.isArray(c.sites)) return false;
+            for (var j = 0; j < c.sites.length; j++) {
+                var s = c.sites[j];
+                if (!Array.isArray(s) || typeof s[0] !== 'string' || typeof s[1] !== 'string') return false;
+            }
+        }
+        return true;
+    }
+
     function readDraft() {
         try {
             var v = JSON.parse(localStorage.getItem(DRAFT_KEY));
-            if (Object.prototype.toString.call(v) === '[object Array]' && v.length) return v;
+            if (isDraft(v)) return v;
         } catch (e) { /* 忽略损坏数据 */ }
         return null;
     }

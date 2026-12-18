@@ -774,6 +774,8 @@
         document.removeEventListener('keydown', onMenuKey, true);
         document.removeEventListener('pointerdown', onDocDown, true);
         window.removeEventListener('resize', closeMenu);
+        // 只有菜单自己占着状态时才回到待机；动作/飞行中关闭菜单不能把状态顶掉
+        if (state !== 'menu') return;
         state = 'idle';
         play(CLIPS.idle, { loop: true });
         scheduleAction();
@@ -788,7 +790,6 @@
         menuEl = document.createElement('div');
         menuEl.className = 'pet-menu';
         menuEl.setAttribute('role', 'menu');
-        menuEl.setAttribute('aria-hidden', 'true');
 
         var title = document.createElement('p');
         title.className = 'pet-menu-title';
@@ -853,6 +854,8 @@
 
     function onDown(e) {
         if (e.button !== undefined && e.button !== 0) return;
+        // 工具列（… / ×）是按钮，不是鱼身：别把按钮点击当成拖拽
+        if (e.target && e.target.closest && e.target.closest('.pet-tool')) return;
         if (menuEl) closeMenu();
         // 半空中抓住它：先停下惯性，不然会和拖拽抢坐标
         if (flyRaf) {
@@ -950,7 +953,7 @@
     } else {
         root.addEventListener('touchstart', function (e) {
             var t = e.touches[0];
-            onDown({ clientX: t.clientX, clientY: t.clientY, button: 0, preventDefault: function () { e.preventDefault(); } });
+            onDown({ clientX: t.clientX, clientY: t.clientY, button: 0, target: e.target, preventDefault: function () { e.preventDefault(); } });
         }, { passive: false });
         window.addEventListener('touchmove', function (e) {
             var t = e.touches[0];
@@ -999,6 +1002,7 @@
         if (ready || !enabled) return;
         ready = true;
         root.hidden = false;
+        root.removeAttribute('aria-hidden');
         park();
         setIdle();
         lastPeriod = period(new Date().getHours());
@@ -1059,6 +1063,7 @@
 
         clearTimeout(slideTimer);
         root.hidden = false;
+        root.removeAttribute('aria-hidden');
         root.classList.add('is-out');   // 先在屏幕左边外，下一帧再滑进来
         park();
         video.src = CLIPS.idle;        // 点开之后才开始下载第一个片段
@@ -1106,6 +1111,7 @@
             if (started) return;               // 期间又点开了，别拆
             detachLayers();
             root.hidden = true;
+            root.setAttribute('aria-hidden', 'true');
             root.classList.remove('is-out');
         }, 420);
 
