@@ -122,7 +122,9 @@ a {
     top: 5px;
     z-index: 2000000;
     cursor: pointer;
-    transition: 0.5s;
+    /* 与 .list 的滑入曲线/时长保持一致，按钮不再比面板慢半拍 */
+    transition: right .38s cubic-bezier(.32, .72, 0, 1),
+        background-color .22s ease, border-radius .22s ease;
 }
 
 #menu:focus-visible {
@@ -140,6 +142,7 @@ a {
     height: 3px;
     background: #ddd;
     border-radius:25px;
+    transition: all .3s cubic-bezier(.32, .72, 0, 1);
 }
 
 #menu i:before {
@@ -151,6 +154,7 @@ a {
     position: absolute;
     right: 0;
     border-radius:25px;
+    transition: all .3s cubic-bezier(.32, .72, 0, 1);
 }
 
 #menu i:after {
@@ -162,6 +166,7 @@ a {
     position: absolute;
     left: 0;
     border-radius:25px;
+    transition: all .3s cubic-bezier(.32, .72, 0, 1);
 }
 
 #menu.on {
@@ -250,6 +255,7 @@ a {
 /* 分区之间留出间隔，标题吸顶时不会互相挤压 */
 .panel-sec + .panel-sec {
     margin-top: 20px;
+    transition: margin-top .3s cubic-bezier(.4, 0, .2, 1);
 }
 
 .panel-links li {
@@ -728,6 +734,7 @@ a {
     cursor: pointer;
     -webkit-user-select: none;
     user-select: none;
+    transition: margin-top .3s cubic-bezier(.4, 0, .2, 1);
 }
 
 /* 折叠箭头：展开时向下，折叠后转成向右 */
@@ -746,7 +753,11 @@ a {
 
 /* 折叠收起的具体过渡在 css/anim.css 里用 max-height 实现 */
 
-.panel-sec.is-collapsed + .panel-sec {
+/* .panel-sec 自身没有 border/padding，它的 margin-top 会和标题的
+   margin-top 折叠（取 max(20, 12) = 20），只改父级的话规则等于没写。
+   两个都收成 12px，收起后分区间距才真正收紧。 */
+.list:not(.filtering) .panel-sec.is-collapsed + .panel-sec,
+.list:not(.filtering) .panel-sec.is-collapsed + .panel-sec .title {
     margin-top: 12px;
 }
 

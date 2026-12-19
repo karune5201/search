@@ -107,20 +107,25 @@
    --links-h 由 js/panel.js 量出实际高度后写入；
    未测量到时用 3000px 兜底，行为仍然正确，只是收起时前段看不出变化。 */
 .panel-links {
+    --links-pad: 8px;
     overflow: hidden;
+    padding-top: var(--links-pad);
     max-height: var(--links-h, 3000px);
-    transition: max-height .3s cubic-bezier(.4, 0, .2, 1), opacity .22s ease;
+    transition: max-height .3s cubic-bezier(.4, 0, .2, 1), opacity .3s ease,
+        padding-top .3s cubic-bezier(.4, 0, .2, 1);
 }
 
 .panel-sec.is-collapsed .panel-links {
     max-height: 0;
     opacity: 0;
+    padding-top: 0;
 }
 
 /* 搜索时强制展开（覆盖折叠） */
 .list.filtering .panel-sec.is-collapsed .panel-links {
     max-height: var(--links-h, 3000px);
     opacity: 1;
+    padding-top: var(--links-pad);
 }
 
 /* ---------- 尊重系统的"减少动态效果"设置 ---------- */
@@ -141,6 +146,12 @@
     .panel-mask,
     .panel-links,
     .panel-links li a,
+    #menu,
+    #menu i,
+    #menu i:before,
+    #menu i:after,
+    .panel-sec + .panel-sec,
+    .panel-sec .title,
     .s-type-list label {
         transition: none !important;
     }

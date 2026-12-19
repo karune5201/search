@@ -61,17 +61,27 @@
     }
 
     /* 量出每个分类列表的真实高度，写进 --links-h，
-       折叠时 max-height 才知道该从多少收缩（css/anim.css 用它做过渡） */
+       折叠时 max-height 才知道该从多少收缩（css/anim.css 用它做过渡）。
+       两个坑：
+       1. scrollHeight 不受 max-height 裁剪影响，折叠中也能量到真实高度，
+          以前临时把 maxHeight 改成 none 再改回来会打断 max-height 过渡，
+          点标题收起时高度瞬间归零、只剩 opacity 在渐变；
+       2. 过滤时量到的只是匹配项的高度，写进 --links-h 会把分类永久压扁，
+          清空搜索后内容被裁掉，所以过滤中直接跳过。 */
     function measureLinks() {
+        if (list.classList.contains('filtering')) return;
         var uls = list.querySelectorAll('.panel-links');
         for (var i = 0; i < uls.length; i++) {
             var ul = uls[i];
-            // 折叠状态下量不到高度，先临时放开再量
+            // 折叠时 padding-top 也被收成 0，scrollHeight 会少掉这一截，
+            // 展开后 max-height 就不够高，底部会被裁掉 8px，这里补回来
             var collapsedNow = ul.parentNode && ul.parentNode.classList.contains('is-collapsed');
-            if (collapsedNow) ul.style.maxHeight = 'none';
-            var h = ul.scrollHeight;
-            if (collapsedNow) ul.style.maxHeight = '';
-            if (h) ul.style.setProperty('--links-h', h + 'px');
+            var pad = parseFloat(getComputedStyle(ul).getPropertyValue('--links-pad')) || 0;
+            var h = ul.scrollHeight + (collapsedNow ? pad : 0);
+            var next = h + 'px';
+            if (h && ul.style.getPropertyValue('--links-h') !== next) {
+                ul.style.setProperty('--links-h', next);
+            }
         }
     }
 
@@ -225,6 +235,8 @@
 
         // 有搜索词时强制展开所有分类，否则搜到的内容会被折叠挡住
         list.classList.toggle('filtering', !!q);
+        // 过滤时量不了真实高度，清空搜索后补量一次
+        if (!q) measureLinks();
     }
 
     if (filterInput) {
@@ -272,7 +284,6 @@
         sec.classList.toggle('is-collapsed', nowCollapsed);
         collapsed[key] = nowCollapsed;
         saveCollapsed();
-        measureLinks();
     });
 
     // 删除站点 / 删除分类（事件委托，重渲染后依然有效）
