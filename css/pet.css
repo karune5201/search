@@ -17,10 +17,11 @@
     letter-spacing: 0;
     left: 0;
     margin-left: -100px;
-    padding: 7px 1px;
+    padding: 7px 3px;
     position: fixed;
+    text-align: center;
     transition: margin-left 1s;
-    width: 16px;
+    width: 12px;
     writing-mode: vertical-rl;
     z-index: 65;
     /* 以下三条只是为了贴近原版观感：竖排字别被系统字体挤歪、别被选中、别出蓝框 */

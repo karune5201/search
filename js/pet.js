@@ -1048,7 +1048,7 @@
         // 和原版一样：看板娘收起来时把手露一条，鱼在桌上就整条缩回屏幕外
         toggleEl.classList.toggle('is-shown', !enabled);
         toggleEl.setAttribute('aria-pressed', enabled ? 'true' : 'false');
-        toggleEl.setAttribute('aria-label', enabled ? '收起桌宠小肥鱼' : '打开桌宠小肥鱼');
+        toggleEl.setAttribute('aria-label', enabled ? '收起桌宠大肥鱼' : '打开桌宠大肥鱼');
     }
 
     function startPet() {
