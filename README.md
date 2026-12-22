@@ -281,7 +281,7 @@ python3 tools/check-links.py --json js/link-status.js --report link-report.md
 交互照 [live2d-widget](https://github.com/stevenjoezhang/live2d-widget) 的看板娘做的：
 
 - 外观：沿用原版 `#waifu-toggle` 的橙底白字竖排样式（`#fa0` 底、`bottom: 66px`），
-  做成**小巧的竖排小把手**：30px 宽、11px 字号，上面就「小肥鱼」三个字
+  做成**贴边细条小把手**：16px 宽、11px 字号，橙色只包住三个字，上面就「小肥鱼」
 - 手感：收起看板娘后**整条把手贴在屏幕左沿、文字完整显示**（不再缩成只剩 10px 的细边），
   鼠标移上去（或键盘 Tab 聚焦）只提亮并加一点投影；结构和原版一样是 `div[role=button]`
 - 键盘：Tab 聚焦把手，Enter/空格 开合

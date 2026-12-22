@@ -494,17 +494,17 @@ python3 tools/bump-assets.py v7     # 自定义
 
 ---
 
-## 二十一、小肥鱼把手贴边显示、整体缩小
+## 二十一、小肥鱼把手贴边收细
 
-原来收起看板娘后把手只从屏幕左边露 10px（`margin-left:-50px`），大半条都缩在屏幕外，
-「小肥鱼」三个字被左沿裁掉笔画。改为整条贴左边沿、文字完整显示，同时把尺寸做小：
-最终定为 30px 宽、11px 字号的小巧竖排把手。
+原来收起看板娘后把手只从屏幕左边露 10px（`margin-left:-50px`），大半条缩在屏幕外、
+「小肥鱼」三个字被左沿裁掉笔画。中间试过放大，效果太占地方；最终定为**贴着屏幕左沿的细条**：
+16px 宽、11px 字号，橙色只包住三个字，几乎不往页面里凸。
 
 | 位置 | 改动 |
 |---|---|
-| `css/pet.css` `.pet-toggle` | 宽度 60px→**30px**，`font-size` 12px→**11px**（加 `font-weight:600`、`letter-spacing:1px`），`padding` `7px 5px`，圆角 `0 4px 4px 0`（贴边只留右侧圆角） |
+| `css/pet.css` `.pet-toggle` | 宽度 60px→**16px**，`font-size` 12px→**11px**（`font-weight:600`、`letter-spacing:0`），`padding` `7px 1px`，圆角 `0 4px 4px 0`（贴边只留右侧圆角） |
 | `css/pet.css` `.pet-toggle.is-shown` | `margin-left` -50px→**0**，整条贴边；hover/focus 不再滑出（避免文字被裁），改为提亮 + 轻投影 |
 | `css/pet.css` `.pet-toggle.is-off` | `margin-left` -36px→**0**，竖屏同样贴边，仅保留 `.82` 透明度；hover 不再位移 |
-| `index.html` / `status.html` | 跑 `tools/bump-assets.py 20261222b`，静态资源版本号升到 `20261222b`，避免浏览器缓存旧 CSS |
+| `index.html` / `status.html` | 跑 `tools/bump-assets.py 20261222c`，静态资源版本号升到 `20261222c`，避免浏览器缓存旧 CSS |
 
-验证：1280×800 与 390×780 两种视口截图，把手均完整贴在左沿、三个字无裁切。
+验证：1280×800 与 390×780 两种视口截图，橙色细条完整贴在左沿、三个字无裁切。

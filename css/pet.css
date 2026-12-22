@@ -14,13 +14,13 @@
     cursor: pointer;
     font-size: 11px;
     font-weight: 600;
-    letter-spacing: 1px;
+    letter-spacing: 0;
     left: 0;
     margin-left: -100px;
-    padding: 7px 5px;
+    padding: 7px 1px;
     position: fixed;
     transition: margin-left 1s;
-    width: 30px;
+    width: 16px;
     writing-mode: vertical-rl;
     z-index: 65;
     /* 以下三条只是为了贴近原版观感：竖排字别被系统字体挤歪、别被选中、别出蓝框 */
