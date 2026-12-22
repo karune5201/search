@@ -491,3 +491,19 @@ python3 tools/bump-assets.py v7     # 自定义
 全段一致，无黑带；亮壁纸探针逐行扫过面板顶 260px，无孤立高亮行（只有各分类
 胶囊自身的 1px 描边）；`tools/check-links.py --selftest` 23/23、
 `tools/check-responsive.py` 14 视口、CSS 大括号配平、预览 200。
+
+---
+
+## 二十一、小肥鱼把手贴边显示、字号加大
+
+原来收起看板娘后把手只从屏幕左边露 10px（`margin-left:-50px`），大半条都缩在屏幕外，
+「小肥鱼」三个字被左沿裁掉笔画。改为整条贴左边沿、文字完整显示，字号也从 12px 提到 17px。
+
+| 位置 | 改动 |
+|---|---|
+| `css/pet.css` `.pet-toggle` | `font-size` 12px→17px，加 `font-weight:700`、`letter-spacing:2px`，`padding` 加宽到 `12px 8px`，圆角改为 `0 5px 5px 0`（贴边只留右侧圆角） |
+| `css/pet.css` `.pet-toggle.is-shown` | `margin-left` -50px→**0**，整条贴边；hover/focus 不再滑出（避免文字被裁），改为提亮 + 轻投影 |
+| `css/pet.css` `.pet-toggle.is-off` | `margin-left` -36px→**0**，竖屏同样贴边，仅保留 `.82` 透明度；hover 不再位移 |
+| `index.html` / `status.html` | 跑 `tools/bump-assets.py`，静态资源版本号升到 `20261222a`，避免浏览器缓存旧 CSS |
+
+验证：1280×800 与 390×780 两种视口截图，把手均完整贴在左沿、三个字无裁切。
