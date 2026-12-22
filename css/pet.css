@@ -3,9 +3,9 @@
    ========================================================= */
 
 /* ---------------- 左侧看板娘把手 ----------------
-   沿用 live2d-widget #waifu-toggle 的配色（#fa0 橙底、白字竖排），但不再缩成细边：
-   收起看板娘后整条贴在屏幕左沿、文字完整显示，做成小巧的竖排小把手（11px）；
-   只有初始未解锁时才整条缩在屏幕外（-100px）。 */
+   沿用 live2d-widget #waifu-toggle 的配色（#fa0 橙底、白字竖排），做成窄的竖排把手（11px）。
+   平时「收纳」在屏幕左沿外，只露出一小条橙边（约 6px）；鼠标移上去 / 键盘聚焦时滑出来，
+   显示完整的「大肥鱼」；移开再自己缩回去。初始未解锁时整条缩在屏幕外（-100px）。 */
 .pet-toggle {
     background-color: #fa0;
     border-radius: 0 4px 4px 0;
@@ -20,7 +20,7 @@
     padding: 7px 3px;
     position: fixed;
     text-align: center;
-    transition: margin-left 1s;
+    transition: margin-left .32s ease;
     width: 12px;
     writing-mode: vertical-rl;
     z-index: 65;
@@ -31,22 +31,20 @@
     -webkit-tap-highlight-color: transparent;
 }
 
-/* 看板娘收起来时整条贴左边沿，鼠标移上去只提亮（不再滑出，避免文字被裁） */
+/* 收纳态：整条宽约 18px，往左收进去 12px，只露 6px 橙边；hover / 聚焦滑出到 0 显示整条 */
 .pet-toggle.is-shown {
-    margin-left: 0;
+    margin-left: -12px;
 }
 
 .pet-toggle.is-shown:hover,
 .pet-toggle.is-shown:focus-visible {
     margin-left: 0;
-    filter: brightness(1.06);
-    box-shadow: 0 4px 14px rgba(0, 0, 0, .28);
     outline: none;
 }
 
-/* 竖屏（且还没横过屏）时把手同样贴边显示，只是降低一点透明度，见 js/pet.js 的 syncHandle() */
+/* 竖屏（且还没横过屏）时同样收纳成一条，只是降低一点透明度，见 js/pet.js 的 syncHandle() */
 .pet-toggle.is-off {
-    margin-left: 0;
+    margin-left: -6px;
     opacity: .82;
 }
 

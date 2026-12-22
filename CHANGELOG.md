@@ -509,3 +509,17 @@ python3 tools/bump-assets.py v7     # 自定义
 | `index.html` / `status.html` | 跑 `tools/bump-assets.py 20261222d`，静态资源版本号升到 `20261222d`，避免浏览器缓存旧 CSS |
 
 验证：1280×800 与 390×780 两种视口截图，橙色细条完整贴在左沿、三字居中且无裁切。
+
+---
+
+## 二十二、大肥鱼把手可收纳：平时只露一条，hover 滑出
+
+上一步把把手做成了整条常显的细条，会一直占着页面左沿。这次改成「收纳」式：
+
+- **收纳态**（`.pet-toggle.is-shown`）：整条宽约 18px，`margin-left:-12px`，只露约 **6px** 橙边
+- **滑出**：`hover` / `:focus-visible` 时 `margin-left:0`，完整显示「大肥鱼」；移开自动缩回
+- **竖屏**（`.is-off`）：同样是收纳态，`margin-left:-6px`（露约 12px，方便手指点），`.82` 透明度
+- 过渡由 `1s` 改为 `.32s ease`，滑出更利落；`outline` 去掉以免聚焦出蓝框
+- `index.html` / `status.html` 跑 `tools/bump-assets.py 20261222e`，版本号升到 `20261222e`
+
+验证：1280×800 收纳态仅露一条橙边；强制展开态截图三字居中完整。
