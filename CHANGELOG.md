@@ -523,3 +523,19 @@ python3 tools/bump-assets.py v7     # 自定义
 - `index.html` / `status.html` 跑 `tools/bump-assets.py 20261222e`，版本号升到 `20261222e`
 
 验证：1280×800 收纳态仅露一条橙边；强制展开态截图三字居中完整。
+
+---
+
+## 二十三、收纳态把手改成一个箭头
+
+上一步把手收成只露一条橙边后，露出的还是被裁掉一半的「大」字，看不出是什么。
+这次让**收纳态只显示一个白色向右的小三角箭头**，hover / 聚焦才换成竖排的「大肥鱼」：
+
+- `.pet-toggle::before` 用 CSS 边框画一个向右的小三角（`border-width:6px 0 6px 8px`、白色），
+  绝对定位 `top/left:50%` + `translate(-50%,-50%)` 居中；hover / `:focus-visible` 时隐藏
+- `.pet-toggle` 去掉原来的 `margin-left:-12px/-6px` 收进屏幕外的做法，改为 `margin-left:0` 贴边；
+  `min-height:44px` 让箭头态和文字态一样高，切换时不会跳动
+- `.pt-label` 默认 `display:none`，hover / 聚焦才 `display:inline`
+- `index.html` / `status.html` 跑 `tools/bump-assets.py 20261222f`，版本号升到 `20261222f`
+
+验证：收纳态为贴左沿的橙条 + 居中白色右向三角；展开态为竖排「大肥鱼」三字，两态同高。

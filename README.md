@@ -281,9 +281,9 @@ python3 tools/check-links.py --json js/link-status.js --report link-report.md
 交互照 [live2d-widget](https://github.com/stevenjoezhang/live2d-widget) 的看板娘做的：
 
 - 外观：沿用原版 `#waifu-toggle` 的橙底白字竖排样式（`#fa0` 底、`bottom: 66px`），
-  做成**贴边细条小把手**：约 18px 宽、11px 字号，橙色只包住三个字且水平居中，上面就「大肥鱼」
-- 手感：收起看板娘后把手**收纳在屏幕左沿外，只露一条约 6px 的橙边**；
-  鼠标移上去（或键盘 Tab 聚焦）滑出显示完整的「大肥鱼」，移开又自动缩回
+  做成**贴着左沿的小竖条把手**：约 18px 宽、11px 字号
+- 收纳态：条上不显示文字，只显示一个**白色向右的小三角箭头**（`::before` 画的，提示可以拉出来）
+- 手感：鼠标移上去（或键盘 Tab 聚焦）箭头换成竖排的「大肥鱼」，移开又变回箭头
   （`.32s` 过渡）；结构和原版一样是 `div[role=button]`
 - 键盘：Tab 聚焦把手，Enter/空格 开合
 - 入场：鱼从屏幕左外侧滑进来；收起时先滑出去，滑完再把视频层卸掉，内存还给浏览器

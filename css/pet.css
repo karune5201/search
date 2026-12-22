@@ -3,9 +3,10 @@
    ========================================================= */
 
 /* ---------------- 左侧看板娘把手 ----------------
-   沿用 live2d-widget #waifu-toggle 的配色（#fa0 橙底、白字竖排），做成窄的竖排把手（11px）。
-   平时「收纳」在屏幕左沿外，只露出一小条橙边（约 6px）；鼠标移上去 / 键盘聚焦时滑出来，
-   显示完整的「大肥鱼」；移开再自己缩回去。初始未解锁时整条缩在屏幕外（-100px）。 */
+   沿用 live2d-widget #waifu-toggle 的配色（#fa0 橙底、白字竖排）。
+   收纳态不显示文字，只显示一个向右的小箭头「›」（提示可以拉出来）；
+   鼠标移上去 / 键盘聚焦时箭头换成竖排的「大肥鱼」；移开再变回箭头。
+   初始未解锁时整条缩在屏幕外（-100px），见 js/pet.js 的 syncHandle()。 */
 .pet-toggle {
     background-color: #fa0;
     border-radius: 0 4px 4px 0;
@@ -17,6 +18,7 @@
     letter-spacing: 0;
     left: 0;
     margin-left: -100px;
+    min-height: 44px;
     padding: 7px 3px;
     position: fixed;
     text-align: center;
@@ -24,35 +26,64 @@
     width: 12px;
     writing-mode: vertical-rl;
     z-index: 65;
-    /* 以下三条只是为了贴近原版观感：竖排字别被系统字体挤歪、别被选中、别出蓝框 */
     line-height: 1;
     -webkit-user-select: none;
     user-select: none;
     -webkit-tap-highlight-color: transparent;
 }
 
-/* 收纳态：整条宽约 18px，往左收进去 12px，只露 6px 橙边；hover / 聚焦滑出到 0 显示整条 */
+/* 收纳态的小箭头：绝对铺满整条，用 flex 居中，跟竖排文字互不干扰 */
+.pet-toggle::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 6px 0 6px 8px;
+    border-color: transparent transparent transparent #fff;
+}
+
+/* 竖排的三个字，默认不显示 */
+.pet-toggle .pt-label {
+    display: none;
+}
+
+/* 收纳态：贴在左沿 */
 .pet-toggle.is-shown {
-    margin-left: -12px;
-}
-
-.pet-toggle.is-shown:hover,
-.pet-toggle.is-shown:focus-visible {
     margin-left: 0;
-    outline: none;
 }
 
-/* 竖屏（且还没横过屏）时同样收纳成一条，只是降低一点透明度，见 js/pet.js 的 syncHandle() */
-.pet-toggle.is-off {
-    margin-left: -6px;
-    opacity: .82;
+/* hover / 聚焦：箭头换成「大肥鱼」文字 */
+.pet-toggle.is-shown:hover .pt-label,
+.pet-toggle.is-shown:focus-visible .pt-label,
+.pet-toggle.is-off:hover .pt-label,
+.pet-toggle.is-off:focus-visible .pt-label {
+    display: inline;
 }
-
+.pet-toggle.is-shown:hover::before,
+.pet-toggle.is-shown:focus-visible::before,
+.pet-toggle.is-off:hover::before,
+.pet-toggle.is-off:focus-visible::before {
+    display: none;
+}
+.pet-toggle.is-shown:hover,
+.pet-toggle.is-shown:focus-visible,
 .pet-toggle.is-off:hover,
 .pet-toggle.is-off:focus-visible {
-    margin-left: 0;
-    opacity: 1;
     outline: none;
+}
+
+/* 竖屏（且还没横过屏）时同样贴边，只是降低一点透明度，见 js/pet.js 的 syncHandle() */
+.pet-toggle.is-off {
+    margin-left: 0;
+    opacity: .82;
+}
+.pet-toggle.is-off:hover,
+.pet-toggle.is-off:focus-visible {
+    opacity: 1;
 }
 
 .pet {
